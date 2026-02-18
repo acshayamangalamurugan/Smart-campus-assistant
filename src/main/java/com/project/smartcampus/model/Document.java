@@ -21,7 +21,7 @@ public class Document {
     private String fileName;
     private LocalDateTime uploadedAt;
 
-    @OneToMany(mappedBy="document", cascade=CascadeType.ALL, orphanRemoval=true, fetch=fetchType.LAZY)
+    @OneToMany(mappedBy="document", cascade=CascadeType.ALL, orphanRemoval=true)
     private List<DocumentChunk> chunks;
 
 }
